@@ -6,6 +6,15 @@
     <description>The Force Codex for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 01.11.04 (30)</title>
+      <pubDate>Mon, 07 Dec 2026 05:16:56 GMT</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>01.11.04</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Behind-the-scenes cleanup to keep the app fast and reliable. Everything looks and works the same.</li></ul>]]></description>
+      <enclosure url="https://github.com/WolfByteWorks/TheForceCodex-Releases/releases/download/v01.11.04-30/TheForceCodex_v01.11.04-30.zip" length="23222434" type="application/octet-stream" sparkle:edSignature="mSZjTFmG87xSVbcc2t94jggaJgy2/3ZIW1ajrHEARl7hBpgcCLd0yXXjjee0NdLx6qqGTpl2CVAEtZN9k+vmAA=="/>
+    </item>
+    <item>
       <title>Version 01.11.00 (28)</title>
       <pubDate>Mon, 30 Nov 2026 00:27:49 GMT</pubDate>
       <sparkle:version>28</sparkle:version>
