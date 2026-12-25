@@ -6,6 +6,15 @@
     <description>The Force Codex for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 01.11.08 (32)</title>
+      <pubDate>Fri, 25 Dec 2026 16:46:34 GMT</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>01.11.08</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>One alert when several new titles arrive at once.</li><li>Fixed alerts that could repeat, including price drop alerts.</li></ul>]]></description>
+      <enclosure url="https://github.com/WolfByteWorks/TheForceCodex-Releases/releases/download/v01.11.08-32/TheForceCodex_v01.11.08-32.zip" length="23252577" type="application/octet-stream" sparkle:edSignature="WjSiE5Gd57bRfaNfda2vmstovygjxql+ryC0u+/3uFwZu43epCcqCItcn5dsvQhdYrz97mBIaU1U4qYgiUP/BA=="/>
+    </item>
+    <item>
       <title>Version 01.11.06 (31)</title>
       <pubDate>Tue, 22 Dec 2026 17:53:31 GMT</pubDate>
       <sparkle:version>31</sparkle:version>
